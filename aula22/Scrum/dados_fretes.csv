@@ -1,0 +1,4 @@
+Registro_frete;Origem;Destino;Cliente;Produto;Status
+000001,Minas Gerais,São Paulo,Francisco,Queijo,Ativo
+0000002,São Paulo,Iguape,LuYz,Queijo,Ativo
+000003,Iguape,Porto Alegre,Samuero,Queijo,Ativo
